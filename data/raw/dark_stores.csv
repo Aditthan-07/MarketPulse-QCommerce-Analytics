@@ -1,0 +1,19 @@
+store_id,city,city_tier,zone_type,store_age_months,monthly_fixed_cost,daily_capacity_orders,rider_fleet_size
+DS-BLR-01,Bengaluru,Tier-1,Residential Dense,5,519100.0,209,33
+DS-BLR-02,Bengaluru,Tier-1,Tech Corridor,13,598000.0,217,35
+DS-BLR-03,Bengaluru,Tier-1,Commercial CBD,8,648800.0,148,24
+DS-BLR-04,Bengaluru,Tier-1,Suburban,21,463500.0,208,33
+DS-BLR-05,Bengaluru,Tier-1,Residential Dense,15,519800.0,151,24
+DS-MUM-01,Mumbai,Tier-1,Residential Dense,15,610100.0,173,28
+DS-MUM-02,Mumbai,Tier-1,Tech Corridor,22,675900.0,197,32
+DS-MUM-03,Mumbai,Tier-1,Commercial CBD,16,667300.0,179,29
+DS-MUM-04,Mumbai,Tier-1,Suburban,5,477400.0,189,30
+DS-DEL-01,Delhi-NCR,Tier-1,Residential Dense,24,509700.0,214,34
+DS-DEL-02,Delhi-NCR,Tier-1,Tech Corridor,7,553800.0,208,33
+DS-DEL-03,Delhi-NCR,Tier-1,Commercial CBD,4,618500.0,227,36
+DS-DEL-04,Delhi-NCR,Tier-1,Suburban,19,417700.0,210,34
+DS-CHE-01,Chennai,Tier-2,Residential Dense,12,343700.0,135,22
+DS-CHE-02,Chennai,Tier-2,Tech Corridor,16,413300.0,115,18
+DS-CHE-03,Chennai,Tier-2,Commercial CBD,26,448800.0,153,24
+DS-CBE-01,Coimbatore,Tier-2,Residential Dense,13,292300.0,126,20
+DS-CBE-02,Coimbatore,Tier-2,Tech Corridor,4,320800.0,135,22

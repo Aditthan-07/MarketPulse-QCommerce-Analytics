@@ -1,0 +1,121 @@
+sku_id,sku_name,category,mrp,unit_cogs,gross_margin_pct,is_perishable,shelf_life_hours,spoilage_rate
+SKU-0001,Farm Tomato 500g,Fresh Produce,34.0,24.48,0.28,True,48,0.052
+SKU-0002,Red Onion 1kg,Fresh Produce,48.0,36.48,0.24,True,168,0.028
+SKU-0003,Baby Spinach 250g,Fresh Produce,45.0,29.7,0.34,True,36,0.068
+SKU-0004,Robusta Banana 6pcs,Fresh Produce,42.0,31.08,0.26,True,60,0.055
+SKU-0005,Coriander Bunch 100g,Fresh Produce,20.0,12.0,0.4,True,24,0.075
+SKU-0006,Ooty Carrot 500g,Fresh Produce,38.0,27.74,0.27,True,96,0.036
+SKU-0007,Tender Coconut 1pc,Fresh Produce,55.0,41.25,0.25,True,72,0.04
+SKU-0008,Green Chilli 100g,Fresh Produce,18.0,11.52,0.36,True,72,0.042
+SKU-0009,Hass Avocado 1pc,Fresh Produce,149.0,99.83,0.33,True,60,0.058
+SKU-0010,Shimla Apple 4pcs,Fresh Produce,165.0,122.1,0.26,True,144,0.03
+SKU-0011,English Cucumber 500g,Fresh Produce,36.0,25.56,0.29,True,72,0.044
+SKU-0012,Button Mushroom 200g,Fresh Produce,58.0,39.44,0.32,True,36,0.065
+SKU-0013,Sweet Corn 2pcs,Fresh Produce,44.0,30.8,0.3,True,72,0.045
+SKU-0014,Pomegranate 500g,Fresh Produce,125.0,91.25,0.27,True,120,0.032
+SKU-0015,Curry Leaves 50g,Fresh Produce,15.0,8.7,0.42,True,36,0.07
+SKU-0016,Hydroponic Lettuce 200g,Fresh Produce,89.0,57.85,0.35,True,48,0.062
+SKU-0017,Alphonso Mango Pack,Fresh Produce,240.0,170.4,0.29,True,72,0.048
+SKU-0018,Ginger 200g,Fresh Produce,35.0,25.2,0.28,True,168,0.025
+SKU-0019,Garlic 200g,Fresh Produce,46.0,34.04,0.26,True,240,0.02
+SKU-0020,Watermelon Kiran 1pc,Fresh Produce,85.0,63.75,0.25,True,96,0.038
+SKU-0021,Toned Milk 500ml,Dairy & Bread,29.0,25.81,0.11,True,36,0.022
+SKU-0022,Full Cream Milk 1L,Dairy & Bread,68.0,59.84,0.12,True,48,0.024
+SKU-0023,Classic Curd Cup 400g,Dairy & Bread,42.0,34.44,0.18,True,96,0.028
+SKU-0024,Malai Paneer 200g,Dairy & Bread,92.0,71.76,0.22,True,120,0.032
+SKU-0025,Salted Butter 100g,Dairy & Bread,58.0,48.72,0.16,True,720,0.008
+SKU-0026,Brown Bread 400g,Dairy & Bread,50.0,39.0,0.22,True,72,0.042
+SKU-0027,Multigrain Loaf 400g,Dairy & Bread,65.0,48.75,0.25,True,72,0.045
+SKU-0028,Cheddar Cheese Slices 200g,Dairy & Bread,135.0,108.0,0.2,True,1080,0.009
+SKU-0029,Greek Yogurt Blueberry 90g,Dairy & Bread,60.0,43.2,0.28,True,144,0.03
+SKU-0030,Farm Fresh Eggs 6pcs,Dairy & Bread,54.0,43.74,0.19,True,168,0.026
+SKU-0031,Cold Coffee Bottle 200ml,Dairy & Bread,45.0,34.2,0.24,True,360,0.012
+SKU-0032,Buttermilk Spiced 200ml,Dairy & Bread,20.0,15.0,0.25,True,168,0.018
+SKU-0033,Sourdough Artisan Loaf,Dairy & Bread,145.0,100.05,0.31,True,48,0.052
+SKU-0034,Ghee Cow Pure 500ml,Dairy & Bread,345.0,286.35,0.17,False,2160,0.004
+SKU-0035,Almond Milk Unsweetened 1L,Dairy & Bread,220.0,162.8,0.26,True,1440,0.008
+SKU-0036,Burger Buns 4pcs,Dairy & Bread,40.0,30.4,0.24,True,96,0.036
+SKU-0037,Fresh Cream 250ml,Dairy & Bread,72.0,57.6,0.2,True,360,0.015
+SKU-0038,Probiotic Drink Pack 5x65ml,Dairy & Bread,90.0,70.2,0.22,True,240,0.018
+SKU-0039,Mozzarella Shredded 200g,Dairy & Bread,130.0,100.1,0.23,True,720,0.012
+SKU-0040,Croissant Butter 2pcs,Dairy & Bread,95.0,64.6,0.32,True,48,0.048
+SKU-0041,Classic Salted Chips 90g,Snacks & Beverages,50.0,38.0,0.24,False,2160,0.004
+SKU-0042,Masala Peanuts 150g,Snacks & Beverages,45.0,33.3,0.26,False,2160,0.004
+SKU-0043,Dark Chocolate Bar 100g,Snacks & Beverages,160.0,115.2,0.28,False,2880,0.003
+SKU-0044,Cola Zero Can 330ml,Snacks & Beverages,40.0,31.2,0.22,False,4320,0.002
+SKU-0045,Sparkling Water 500ml,Snacks & Beverages,60.0,43.8,0.27,False,4320,0.002
+SKU-0046,Roasted Makhana Peri-Peri 60g,Snacks & Beverages,110.0,72.6,0.34,False,2160,0.004
+SKU-0047,Filter Coffee Decoction 200ml,Snacks & Beverages,115.0,81.65,0.29,True,1440,0.005
+SKU-0048,Energy Drink 250ml,Snacks & Beverages,125.0,92.5,0.26,False,4320,0.002
+SKU-0049,Butter Murukku 200g,Snacks & Beverages,85.0,59.5,0.3,True,1440,0.006
+SKU-0050,Protein Bar Choco Almond 50g,Snacks & Beverages,120.0,80.4,0.33,False,2880,0.003
+SKU-0051,Mango Juice Tetra 1L,Snacks & Beverages,110.0,84.7,0.23,False,2880,0.004
+SKU-0052,Nacho Cheese Tortillas 150g,Snacks & Beverages,90.0,65.7,0.27,False,2160,0.004
+SKU-0053,Green Tea Honey Lemon 25bags,Snacks & Beverages,165.0,113.85,0.31,False,4320,0.002
+SKU-0054,Cashew Roasted Salted 100g,Snacks & Beverages,175.0,131.25,0.25,False,2160,0.004
+SKU-0055,Biscuit Digestive Pack 400g,Snacks & Beverages,95.0,74.1,0.22,False,2880,0.003
+SKU-0056,Instant Popcorn Butter 90g,Snacks & Beverages,40.0,28.4,0.29,False,2880,0.003
+SKU-0057,Electrolyte Drink 500ml,Snacks & Beverages,55.0,40.7,0.26,False,3600,0.002
+SKU-0058,Oat Cookies 150g,Snacks & Beverages,85.0,61.2,0.28,False,2160,0.004
+SKU-0059,Cold Brew Can 250ml,Snacks & Beverages,110.0,74.8,0.32,False,2160,0.004
+SKU-0060,Trail Mix Berries 150g,Snacks & Beverages,195.0,136.5,0.3,False,2160,0.004
+SKU-0061,Sona Masoori Rice 5kg,Staples & Pantry,340.0,292.4,0.14,False,4320,0.002
+SKU-0062,Chakki Fresh Atta 5kg,Staples & Pantry,265.0,225.25,0.15,False,2160,0.004
+SKU-0063,Toor Dal Unpolished 1kg,Staples & Pantry,175.0,147.0,0.16,False,4320,0.002
+SKU-0064,Cold-Pressed Gingelly Oil 1L,Staples & Pantry,390.0,315.9,0.19,False,4320,0.002
+SKU-0065,Sunflower Cooking Oil 1L,Staples & Pantry,155.0,134.85,0.13,False,4320,0.002
+SKU-0066,Iodized Crystal Salt 1kg,Staples & Pantry,28.0,22.12,0.21,False,4320,0.001
+SKU-0067,Turmeric Powder 200g,Staples & Pantry,68.0,49.64,0.27,False,4320,0.002
+SKU-0068,Idli Dosa Batter 1kg,Staples & Pantry,78.0,57.72,0.26,True,96,0.032
+SKU-0069,Rolled Oats 1kg,Staples & Pantry,195.0,146.25,0.25,False,4320,0.002
+SKU-0070,Organic Honey 500g,Staples & Pantry,295.0,209.45,0.29,False,4320,0.002
+SKU-0071,Basmati Classic 1kg,Staples & Pantry,145.0,118.9,0.18,False,4320,0.002
+SKU-0072,Peanut Butter Creamy 340g,Staples & Pantry,185.0,135.05,0.27,False,4320,0.002
+SKU-0073,Instant Noodles 4-Pack,Staples & Pantry,60.0,48.6,0.19,False,4320,0.002
+SKU-0074,Pasta Penne 500g,Staples & Pantry,130.0,98.8,0.24,False,4320,0.002
+SKU-0075,Garam Masala 100g,Staples & Pantry,88.0,60.72,0.31,False,4320,0.002
+SKU-0076,Filter Coffee Powder 250g,Staples & Pantry,160.0,120.0,0.25,False,2880,0.003
+SKU-0077,Sugar Sulphurless 1kg,Staples & Pantry,58.0,51.04,0.12,False,4320,0.002
+SKU-0078,Poha Thick 500g,Staples & Pantry,48.0,38.4,0.2,False,2880,0.003
+SKU-0079,Soy Sauce 200ml,Staples & Pantry,75.0,54.0,0.28,False,4320,0.002
+SKU-0080,Tomato Ketchup 500g,Staples & Pantry,115.0,88.55,0.23,False,4320,0.002
+SKU-0081,Sunscreen SPF50 Gel 50g,Personal Care,399.0,255.36,0.36,False,4320,0.001
+SKU-0082,Gentle Face Wash 100ml,Personal Care,225.0,148.5,0.34,False,4320,0.001
+SKU-0083,Herbal Shampoo 340ml,Personal Care,260.0,182.0,0.3,False,4320,0.001
+SKU-0084,Toothpaste Fresh Gel 150g,Personal Care,110.0,81.4,0.26,False,4320,0.001
+SKU-0085,Body Wash Citrus 250ml,Personal Care,215.0,144.05,0.33,False,4320,0.001
+SKU-0086,Deodorant Spray 150ml,Personal Care,230.0,156.4,0.32,False,4320,0.001
+SKU-0087,Hand Sanitizer 100ml,Personal Care,55.0,35.75,0.35,False,4320,0.001
+SKU-0088,Moisturizing Lotion 200ml,Personal Care,240.0,165.6,0.31,False,4320,0.001
+SKU-0089,Lip Balm Berry 4.5g,Personal Care,150.0,93.0,0.38,False,4320,0.001
+SKU-0090,Wet Wipes Pack 72pcs,Personal Care,165.0,108.9,0.34,False,4320,0.002
+SKU-0091,Razor Cartridge 2pcs,Personal Care,285.0,202.35,0.29,False,4320,0.001
+SKU-0092,Cotton Pads 100pcs,Personal Care,120.0,75.6,0.37,False,4320,0.001
+SKU-0093,Micellar Water 125ml,Personal Care,199.0,129.35,0.35,False,4320,0.001
+SKU-0094,Hair Serum Argan 50ml,Personal Care,295.0,188.8,0.36,False,4320,0.001
+SKU-0095,Antiseptic Liquid 250ml,Personal Care,140.0,106.4,0.24,False,4320,0.001
+SKU-0096,Bandage Strips 20pcs,Personal Care,65.0,44.2,0.32,False,4320,0.001
+SKU-0097,Laundry Detergent Liquid 1L,Personal Care,235.0,183.3,0.22,False,4320,0.002
+SKU-0098,Dishwash Gel 500ml,Personal Care,125.0,93.75,0.25,False,4320,0.002
+SKU-0099,Garbage Bags Medium 30pcs,Personal Care,95.0,61.75,0.35,False,4320,0.001
+SKU-0100,Kitchen Paper Towels 2-Roll,Personal Care,145.0,102.95,0.29,False,4320,0.002
+SKU-0101,Vanilla Ice Cream Tub 700ml,Instant & Frozen,210.0,151.2,0.28,True,720,0.018
+SKU-0102,Choco Cone Pack 4pcs,Instant & Frozen,160.0,116.8,0.27,True,720,0.018
+SKU-0103,Frozen Green Peas 500g,Instant & Frozen,115.0,86.25,0.25,True,1440,0.01
+SKU-0104,Veg Momos Frozen 10pcs,Instant & Frozen,155.0,106.95,0.31,True,720,0.016
+SKU-0105,Chicken Nuggets 300g,Instant & Frozen,245.0,173.95,0.29,True,720,0.018
+SKU-0106,French Fries Classic 425g,Instant & Frozen,135.0,99.9,0.26,True,1440,0.012
+SKU-0107,Ready-to-Eat Paneer Meal,Instant & Frozen,140.0,98.0,0.3,True,1440,0.008
+SKU-0108,Malabar Parotta 5pcs,Instant & Frozen,95.0,68.4,0.28,True,720,0.015
+SKU-0109,Frozen Sweet Corn 500g,Instant & Frozen,110.0,81.4,0.26,True,1440,0.01
+SKU-0110,Chocolate Gelato Cup 125ml,Instant & Frozen,135.0,90.45,0.33,True,720,0.018
+SKU-0111,Cheese Corn Nuggets 250g,Instant & Frozen,165.0,115.5,0.3,True,720,0.016
+SKU-0112,Cold Brew Ice Cubes Pack,Instant & Frozen,99.0,63.36,0.36,True,720,0.015
+SKU-0113,Frozen Pizza Margherita,Instant & Frozen,249.0,171.81,0.31,True,720,0.016
+SKU-0114,Mango Sorbet Stick,Instant & Frozen,65.0,44.2,0.32,True,720,0.018
+SKU-0115,Mini Samosa Frozen 12pcs,Instant & Frozen,145.0,100.05,0.31,True,720,0.015
+SKU-0116,Masala Oats Cup 55g,Instant & Frozen,45.0,31.95,0.29,False,2880,0.004
+SKU-0117,Cup Noodles Spicy 70g,Instant & Frozen,55.0,40.15,0.27,False,2880,0.004
+SKU-0118,Frozen Edamame Pods 400g,Instant & Frozen,220.0,149.6,0.32,True,1440,0.012
+SKU-0119,Kulfi Malai Stick 2pcs,Instant & Frozen,90.0,62.1,0.31,True,720,0.018
+SKU-0120,Garlic Bread Frozen 200g,Instant & Frozen,125.0,87.5,0.3,True,720,0.016
