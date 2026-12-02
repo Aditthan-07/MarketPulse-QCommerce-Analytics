@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment & secrets
+.env
+
+# Large binary warehouse files (rebuilt via scripts/build_dataset.py)
+data/warehouse/*.duckdb
+data/warehouse/*.duckdb.wal
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
