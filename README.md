@@ -90,6 +90,6 @@ streamlit run app.py
 ---
 
 ## Documentation
-- [**Economic Model & Formulas**](docs/ECONOMIC_MODEL.md)
+- [**Economic Model & Formulas**](docs/ECONOMIC_MODEL.md) — includes validated simulator bounds for AOV, margin/spoilage percentages, costs, and monthly order volume.
 - [**Data Dictionary (7 Tables)**](docs/DATA_DICTIONARY.md)
 - [**Key Business Findings**](docs/KEY_FINDINGS.md)
