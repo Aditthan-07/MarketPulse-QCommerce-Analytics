@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import math
 
+import pytest
+
 from src.cohort_retention import compute_channel_payback_summary, compute_cohort_retention_ltv
 from src.sku_spoilage import compute_abc_xyz_matrix, compute_category_spoilage
 from src.sla_bottlenecks import compute_city_sla_summary, compute_sla_breakdown
@@ -88,3 +90,47 @@ def test_cohort_retention_and_sku_matrix(mini_warehouse: dict[str, object]) -> N
     abc_df = compute_abc_xyz_matrix(tables["order_items"], tables["skus"], tables["orders"])
     assert set(abc_df["abc_class"]).issubset({"A", "B", "C"})
     assert set(abc_df["xyz_class"]).issubset({"X", "Y", "Z"})
+
+
+def test_simulator_input_validation_and_fee_threshold() -> None:
+    below_threshold = simulate_unit_economics(
+        aov=150,
+        gross_margin_pct=24.0,
+        spoilage_pct=2.0,
+        rider_payout=50.0,
+        packaging_cost=8.0,
+        free_delivery_threshold=199.0,
+        delivery_fee=29.0,
+        handling_fee=7.0,
+        monthly_fixed_cost=400_000,
+        monthly_orders=2000,
+    )
+    assert below_threshold["applied_delivery_fee"] == 29.0
+
+    with pytest.raises(ValueError, match="monthly_orders"):
+        simulate_unit_economics(
+            aov=300,
+            gross_margin_pct=24.0,
+            spoilage_pct=2.0,
+            rider_payout=50.0,
+            packaging_cost=8.0,
+            free_delivery_threshold=199.0,
+            delivery_fee=29.0,
+            handling_fee=7.0,
+            monthly_fixed_cost=400_000,
+            monthly_orders=0,
+        )
+
+    with pytest.raises(ValueError, match="gross_margin_pct"):
+        simulate_unit_economics(
+            aov=300,
+            gross_margin_pct=120.0,
+            spoilage_pct=2.0,
+            rider_payout=50.0,
+            packaging_cost=8.0,
+            free_delivery_threshold=199.0,
+            delivery_fee=29.0,
+            handling_fee=7.0,
+            monthly_fixed_cost=400_000,
+            monthly_orders=2000,
+        )
