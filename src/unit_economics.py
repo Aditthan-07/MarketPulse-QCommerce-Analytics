@@ -111,6 +111,27 @@ def simulate_unit_economics(
     monthly_orders: int,
 ) -> dict[str, float]:
     """Compute per-order and monthly dark-store P&L under simulated levers."""
+    if aov < 0:
+        raise ValueError("aov must be non-negative.")
+    if not 0.0 <= gross_margin_pct <= 100.0:
+        raise ValueError("gross_margin_pct must be between 0 and 100.")
+    if not 0.0 <= spoilage_pct <= 100.0:
+        raise ValueError("spoilage_pct must be between 0 and 100.")
+    if any(
+        val < 0
+        for val in (
+            rider_payout,
+            packaging_cost,
+            free_delivery_threshold,
+            delivery_fee,
+            handling_fee,
+            monthly_fixed_cost,
+        )
+    ):
+        raise ValueError("Cost and fee inputs must be non-negative.")
+    if monthly_orders <= 0:
+        raise ValueError("monthly_orders must be positive.")
+
     applied_delivery_fee = 0.0 if aov >= free_delivery_threshold else delivery_fee
     net_revenue = aov + applied_delivery_fee + handling_fee
     cogs = aov * (1.0 - gross_margin_pct / 100.0)
@@ -118,7 +139,7 @@ def simulate_unit_economics(
     cm1 = net_revenue - cogs - spoilage
     pg_fee = net_revenue * PAYMENT_GATEWAY_RATE
     cm2 = cm1 - rider_payout - packaging_cost - pg_fee
-    overhead_per_order = monthly_fixed_cost / max(1, monthly_orders)
+    overhead_per_order = monthly_fixed_cost / monthly_orders
     cm3 = cm2 - overhead_per_order
 
     # Breakeven monthly orders needed to cover fixed rent + staff at current CM2
